@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Manoela Arruda | Videomaker e story maker</title>
+<meta name="description" content="Portfólio de Manoela Arruda, da Menina Produções: vídeos, stories e marketing digital para o axé.">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ouro:#c9a24b;--claro:#f4e3ab;--texto:#ece5d6;--suave:#b0a691;--carvao:#0e0b06;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+body{background:#000;color:var(--texto);font:300 1.05rem/1.7 Jost,system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.logo-t,.card strong,.fatos b,.passos b,.numero{font-family:Marcellus,Georgia,serif;font-weight:400}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--claro);outline-offset:3px}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+.star{width:16px;height:16px;fill:var(--claro);flex:none}
+.ouro,h1,h2{background:linear-gradient(100deg,#b18a35,#f9ecbc 45%,#c29b43);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{font-size:clamp(3rem,9vw,7.2rem);line-height:1.04;padding-bottom:.1em}
+h2{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.18;margin-bottom:14px}
+h3{font-size:1.55rem;color:var(--claro);line-height:1.3;margin-bottom:8px}
+section{padding:110px 0;position:relative}
+.cab{text-align:center;max-width:640px;margin:0 auto 54px;color:var(--suave)}
+.btn{display:inline-block;border:1px solid var(--ouro);border-radius:99px;padding:13px 30px;font:400 1rem Jost,sans-serif;color:var(--texto);background:#0006;cursor:pointer;transition:.3s}
+.btn:hover{box-shadow:0 0 28px #c9a24b66;transform:translateY(-2px)}
+.cheio{background:linear-gradient(100deg,#c9a24b,#f4e3ab,#c9a24b);color:#000;border-color:transparent}
+.barra{position:fixed;top:0;left:0;height:2px;background:var(--claro);width:0;z-index:8}
+nav{position:fixed;inset:0 0 auto;z-index:7;transition:.3s;padding:14px 0}
+nav.solido{background:#000e;border-bottom:1px solid #c9a24b40}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo-t{display:flex;align-items:center;gap:10px;font-size:1.25rem}
+.links{display:flex;gap:30px;align-items:center}
+.links a:not(.btn):hover{color:var(--claro)}
+.links .btn{padding:8px 22px}
+.menu{display:none;background:none;border:1px solid var(--ouro);border-radius:99px;color:var(--claro);padding:6px 16px;font:inherit}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;overflow:hidden;padding:120px 0 80px}
+.mural{position:absolute;inset:0;display:grid;grid-template-columns:repeat(4,1fr);opacity:.42}
+.mural video{width:100%;height:100%;object-fit:cover;min-height:0}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(420px at var(--x,50%) var(--y,40%),#0000,#000a 100%),linear-gradient(#000a,#0004 45%,#000)}
+.hero .wrap{position:relative;z-index:1;text-shadow:0 2px 20px #000}
+.hero h1{text-shadow:none;filter:drop-shadow(0 4px 24px #000)}
+.hero p{max-width:600px;margin:18px auto 34px;font-size:1.2rem}
+.nome{font:400 clamp(1.2rem,3vw,1.6rem) Marcellus,serif;letter-spacing:.06em;color:var(--claro);margin-bottom:14px}
+.acoes{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.faixa{overflow:hidden;border-block:1px solid #c9a24b55;padding:18px 0;background:var(--carvao)}
+.faixa div{display:flex;gap:34px;align-items:center;width:max-content;animation:corre 30s linear infinite;font:400 1.3rem Marcellus,serif;color:var(--claro)}
+@keyframes corre{to{transform:translateX(-33.333%)}}
+.sobre{display:grid;grid-template-columns:5fr 6fr;gap:80px;align-items:center}
+.foto{position:relative;max-width:430px;width:100%;justify-self:center;border:1px solid var(--ouro);padding:10px;border-radius:999px 999px 6px 6px;box-shadow:0 0 80px #c9a24b26}
+.foto img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 55%;border-radius:999px 999px 3px 3px}
+.sobre p{color:var(--suave);margin-bottom:16px}
+.fatos{display:grid;grid-template-columns:repeat(3,1fr);margin:30px 0;border-block:1px solid #c9a24b40}
+.fatos div{padding:20px 6px;text-align:center}
+.fatos b{display:block;font-size:2.2rem;color:var(--claro)}
+.fatos span{font-size:.9rem;color:var(--suave)}
+.destaque{background:linear-gradient(#000,var(--carvao),#000)}
+.destaque .wrap{display:grid;grid-template-columns:1fr 360px;gap:70px;align-items:center}
+.destaque p{color:var(--suave);margin-bottom:28px;max-width:46ch}
+.card{position:relative;aspect-ratio:9/16;border:1px solid #c9a24b66;border-radius:14px;overflow:hidden;background:#000;cursor:pointer;text-align:left;color:var(--texto);font:inherit;transition:border-color .3s,transform .2s,box-shadow .3s;width:100%}
+.card:hover{border-color:var(--claro);box-shadow:0 18px 60px #c9a24b33}
+.card video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.leg{position:absolute;inset:auto 0 0;padding:90px 20px 20px;background:linear-gradient(#0000,#000d 45%,#000)}
+.leg em{display:inline-block;font-style:normal;font-size:.82rem;color:var(--claro);border:1px solid #c9a24b99;border-radius:99px;padding:1px 12px;margin-bottom:10px}
+.leg strong{display:block;font-size:1.45rem;line-height:1.25;color:var(--claro);margin-bottom:6px}
+.leg span{display:block;font-size:.94rem;line-height:1.5}
+.play{position:absolute;top:16px;right:16px;width:46px;height:46px;border-radius:50%;background:#000a;border:1px solid var(--claro);z-index:1}
+.play::after{content:"";position:absolute;left:18px;top:14px;border-style:solid;border-width:8px 0 8px 12px;border-color:#0000 #0000 #0000 var(--claro)}
+.filtros{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:36px}
+.filtros .btn{padding:8px 24px}
+.filtros .on{background:var(--claro);color:#000}
+.grid{display:flex;flex-wrap:wrap;gap:26px;justify-content:center}
+.grid .card{width:calc((100% - 52px)/3)}
+.grid .card[hidden]{display:none}
+.servs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.serv{border:1px solid #c9a24b4d;border-radius:200px 200px 14px 14px;overflow:hidden;background:var(--carvao);transition:transform .2s,border-color .3s}
+.serv:hover{border-color:var(--claro)}
+.serv img{width:100%;height:270px;object-fit:cover;display:block}
+.serv div{padding:26px}
+.serv p,.passos p{color:var(--suave);font-size:.98rem}
+.serv ul{list-style:none;margin-top:18px;border-top:1px solid #c9a24b33;padding-top:14px}
+.serv li{padding:4px 0 4px 22px;position:relative;font-size:.96rem}
+.serv li::before{content:"✦";position:absolute;left:0;color:var(--ouro)}
+.passos{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.passos b{display:grid;place-items:center;width:62px;height:62px;margin:0 auto 18px;border:1px solid var(--ouro);border-radius:50%;font-size:1.5rem;color:var(--claro);background:#000}
+.menina{background:var(--carvao);text-align:center;border-block:1px solid #c9a24b40}
+.menina img{width:230px;aspect-ratio:1;border-radius:50%;object-fit:contain;background:#000;border:1px solid var(--ouro);box-shadow:0 0 90px #c9a24b40;margin-bottom:30px}
+.contato{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+.contato p{color:var(--suave);margin-bottom:24px}
+.numero{display:block;font-size:clamp(1.8rem,4vw,2.6rem);color:var(--claro);margin-bottom:24px}
+form{border:1px solid #c9a24b66;border-radius:18px;padding:30px;background:var(--carvao);display:grid;gap:16px}
+label{font-size:.95rem}
+input,select{display:block;width:100%;margin-top:6px;background:#000;color:var(--texto);border:1px solid #c9a24b55;border-radius:10px;padding:12px 14px;font:inherit}
+footer{border-top:1px solid #c9a24b40;padding:36px 0 100px;text-align:center;color:var(--suave)}
+.zap{position:fixed;right:18px;bottom:18px;z-index:6;padding:12px 22px}
+.tela{position:fixed;inset:0;background:#000;display:none;z-index:20;grid-template-rows:auto minmax(0,1fr) auto;padding:max(12px,env(safe-area-inset-top)) 12px max(12px,env(safe-area-inset-bottom))}
+.tela.aberta{display:grid}
+.tela video{width:100%;height:100%;object-fit:contain}
+.tela .topo,.tela .baixo{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.tela h3{font-size:1.15rem;margin:0}
+.tela .btn{padding:8px 20px}
+@media(max-width:920px){
+.menu{display:block}.links{display:none;position:absolute;top:100%;left:0;right:0;background:#000;flex-direction:column;padding:24px;border-bottom:1px solid var(--ouro)}.links.aberto{display:flex}
+.mural{grid-template-columns:repeat(2,1fr)}.mural video:nth-child(n+3){display:none}
+.sobre,.destaque .wrap,.contato{grid-template-columns:1fr;gap:44px;text-align:center}
+.destaque .card{max-width:340px;margin:auto}form{text-align:left}
+.servs{grid-template-columns:1fr;max-width:440px;margin:auto}.passos{grid-template-columns:1fr 1fr}
+.grid .card{width:calc((100% - 26px)/2)}section{padding:76px 0}}
+@media(max-width:560px){.grid .card{width:100%;max-width:360px}.passos{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.faixa div{animation:none}*{transition:none!important}}
+</style></head><body>
+<div class="barra"></div>
+<nav><div class="wrap"><a class="logo-t" href="#inicio"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.8 7 5 11.2 12 12-7 .8-11.2 5-12 12-.8-7-5-11.2-12-12C7 11.2 11.2 7 12 0z"/></svg>Manoela Arruda</a><button class="menu">Menu</button>
+<div class="links"><a href="#sobre">Sobre</a><a href="#trabalho">Trabalho</a><a href="#servicos">Serviços</a><a href="#contato">Contato</a><a class="btn" href="https://wa.me/5573988057306?text=Ol%C3%A1%2C%20Manoela!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento</a></div></div></nav>
+<header class="hero" id="inicio"><div class="mural" aria-hidden="true"><video class="auto" muted loop playsinline preload="none" poster="capas/capa-3.jpg" src="previas/previa-3.mp4"></video><video class="auto" muted loop playsinline preload="none" poster="capas/capa-2.jpg" src="previas/previa-2.mp4"></video><video class="auto" muted loop playsinline preload="none" poster="capas/capa-5.jpg" src="previas/previa-5.mp4"></video><video class="auto" muted loop playsinline preload="none" poster="capas/capa-6.jpg" src="previas/previa-6.mp4"></video></div>
+<div class="wrap"><p class="nome">Manoela Arruda</p><h1>Eternizamos<br>o seu sagrado</h1><p>Videomaker e story maker para o axé. Cada toque, cada giro e cada detalhe da sua celebração, guardados com sensibilidade.</p>
+<div class="acoes"><a class="btn cheio" href="#trabalho">Ver meu trabalho</a><a class="btn" href="#contato">Pedir orçamento</a></div></div></header>
+<div class="faixa" aria-hidden="true"><div><span>Videomaker</span><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.8 7 5 11.2 12 12-7 .8-11.2 5-12 12-.8-7-5-11.2-12-12C7 11.2 11.2 7 12 0z"/></svg><span>Story maker</span><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.8 7 5 11.2 12 12-7 .8-11.2 5-12 12-.8-7-5-11.2-12-12C7 11.2 11.2 7 12 0z"/></svg><span>Marketing digital</span><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.8 7 5 11.2 12 12-7 .8-11.2 5-12 12-.8-7-5-11.2-12-12C7 11.2 11.2 7 12 0z"/></svg><span>Menina Produções</span><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.8 7 5 11.2 12 12-7 .8-11.2 5-12 12-.8-7-5-11.2-12-12C7 11.2 11.2 7 12 0z"/></svg><span>Videomaker</span><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.8 7 5 11.2 12 12-7 .8-11.2 5-12 12-.8-7-5-11.2-12-12C7 11.2 11.2 7 12 0z"/></svg><span>Story maker</span><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.8 7 5 11.2 12 12-7 .8-11.2 5-12 12-.8-7-5-11.2-12-12C7 11.2 11.2 7 12 0z"/></svg><span>Marketing digital</span><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.8 7 5 11.2 12 12-7 .8-11.2 5-12 12-.8-7-5-11.2-12-12C7 11.2 11.2 7 12 0z"/></svg><span>Menina Produções</span><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.8 7 5 11.2 12 12-7 .8-11.2 5-12 12-.8-7-5-11.2-12-12C7 11.2 11.2 7 12 0z"/></svg><span>Videomaker</span><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.8 7 5 11.2 12 12-7 .8-11.2 5-12 12-.8-7-5-11.2-12-12C7 11.2 11.2 7 12 0z"/></svg><span>Story maker</span><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.8 7 5 11.2 12 12-7 .8-11.2 5-12 12-.8-7-5-11.2-12-12C7 11.2 11.2 7 12 0z"/></svg><span>Marketing digital</span><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.8 7 5 11.2 12 12-7 .8-11.2 5-12 12-.8-7-5-11.2-12-12C7 11.2 11.2 7 12 0z"/></svg><span>Menina Produções</span><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.8 7 5 11.2 12 12-7 .8-11.2 5-12 12-.8-7-5-11.2-12-12C7 11.2 11.2 7 12 0z"/></svg></div></div>
+<main>
+<section id="sobre"><div class="wrap sobre"><div class="foto"><img src="img/foto.jpg" alt="Foto de Manoela Arruda"></div>
+<div><h2>Quem sou eu</h2><p>Sou Manoela Arruda, tenho 24 anos e trabalho com marketing digital desde 2020.</p><p>Hoje também atuo como videomaker e story maker para o axé. Uno o olhar de quem entende de redes sociais ao cuidado de quem sabe que cada celebração é história e memória.</p>
+<div class="fatos"><div><b>2020</b><span>início no marketing digital</span></div><div><b>24</b><span>anos de idade</span></div><div><b>axé</b><span>meu foco em vídeo</span></div></div>
+<a class="btn" href="https://www.instagram.com/menina_producoes/" target="_blank" rel="noopener">Me acompanhe no Instagram</a></div></div></section>
+<section class="destaque"><div class="wrap"><div><h2>Para você, não é só uma festa</h2><p>É história, é axé, é memória. Neste vídeo eu apresento o meu trabalho e o jeito como registro cada casa.</p><a class="btn cheio" href="https://wa.me/5573988057306?text=Ol%C3%A1%2C%20Manoela!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Quero registrar minha celebração</a></div>
+<button class="card" data-i="1" data-t="Eternizamos o seu sagrado"><video class="auto" muted loop playsinline preload="none" poster="capas/capa-1.jpg" src="previas/previa-1.mp4"></video><span class="play"></span><span class="leg"><em>Apresentação</em><strong>Eternizamos o seu sagrado</strong><span>Conheça o meu olhar em menos de um minuto.</span></span></button></div></section>
+<section id="trabalho"><div class="wrap"><div class="cab"><h2>Meu trabalho</h2><p>Clique em um vídeo para assistir em tela cheia, com som.</p></div>
+<div class="filtros"><button class="btn on" data-f="todos" aria-pressed="true">Todos</button><button class="btn" data-f="festa" aria-pressed="false">Festas</button><button class="btn" data-f="ritual" aria-pressed="false">Rituais</button><button class="btn" data-f="detalhe" aria-pressed="false">Detalhes</button></div>
+<div class="grid"><button class="card" data-cat="ritual" data-i="2" data-t="Prosperidade do Povo Cigano"><video class="auto" muted loop playsinline preload="none" poster="capas/capa-2.jpg" src="previas/previa-2.mp4"></video><span class="play"></span><span class="leg"><em>Ritual</em><strong>Prosperidade do Povo Cigano</strong><span>Frutas abertas, fitas e mãos em oração: o ritual contado passo a passo, sob o sol.</span></span></button><button class="card" data-cat="festa" data-i="3" data-t="Quando a casa inteira dança"><video class="auto" muted loop playsinline preload="none" poster="capas/capa-3.jpg" src="previas/previa-3.mp4"></video><span class="play"></span><span class="leg"><em>Festa</em><strong>Quando a casa inteira dança</strong><span>O giro das saias, o brinde e a alegria de quem veio celebrar junto.</span></span></button><button class="card" data-cat="detalhe" data-i="4" data-t="A mesa antes da chegada"><video class="auto" muted loop playsinline preload="none" poster="capas/capa-4.jpg" src="previas/previa-4.mp4"></video><span class="play"></span><span class="leg"><em>Detalhes</em><strong>A mesa antes da chegada</strong><span>Flores, doces e luzes: o cuidado de quem preparou tudo, guardado em cada detalhe.</span></span></button><button class="card" data-cat="festa" data-i="5" data-t="O som que acende a noite"><video class="auto" muted loop playsinline preload="none" poster="capas/capa-5.jpg" src="previas/previa-5.mp4"></video><span class="play"></span><span class="leg"><em>Festa</em><strong>O som que acende a noite</strong><span>Atabaques, chamas e sorrisos, do primeiro toque ao último abraço.</span></span></button><button class="card" data-cat="ritual" data-i="6" data-t="Sob a luz vermelha"><video class="auto" muted loop playsinline preload="none" poster="capas/capa-6.jpg" src="previas/previa-6.mp4"></video><span class="play"></span><span class="leg"><em>Ritual</em><strong>Sob a luz vermelha</strong><span>Corpo, sombra e entrega em um registro de atmosfera intensa.</span></span></button></div></div></section>
+<section id="servicos" class="destaque"><div class="wrap" style="display:block"><div class="cab"><h2>O que eu faço</h2><p>Do registro no dia à presença nas redes.</p></div><div class="servs"><article class="serv tilt"><img src="capas/capa-3.jpg" alt="" loading="lazy"><div><h3>Videomaker</h3><p>Filmagem e edição da sua celebração, transformada em um vídeo para rever e compartilhar.</p><ul><li>Cobertura da cerimônia e da festa</li><li>Edição com trilha e ritmo</li><li>Formato vertical para redes sociais</li></ul></div></article><article class="serv tilt"><img src="capas/capa-4.jpg" alt="" loading="lazy"><div><h3>Story maker</h3><p>Os melhores momentos registrados enquanto acontecem, prontos para os seus stories.</p><ul><li>Bastidores e preparativos</li><li>Momentos marcantes da celebração</li><li>Vídeos curtos e dinâmicos</li></ul></div></article><article class="serv tilt"><img src="capas/capa-2.jpg" alt="" loading="lazy"><div><h3>Marketing digital</h3><p>Experiência desde 2020 para que o seu trabalho e a sua casa sejam vistos.</p><ul><li>Conteúdo para Instagram</li><li>Planejamento de publicações</li><li>Posicionamento nas redes</li></ul></div></article></div></div></section>
+<section><div class="wrap"><div class="cab"><h2>Como funciona</h2><p>Quatro passos, da primeira mensagem à entrega.</p></div><ol class="passos"><li><b>1</b><h3>Conversa</h3><p>Você me conta sobre a celebração, a data e o que não pode faltar.</p></li><li><b>2</b><h3>Combinado</h3><p>Alinhamos o que será registrado e os cuidados que a casa pede.</p></li><li><b>3</b><h3>No dia</h3><p>Acompanho tudo com presença discreta e olhar atento.</p></li><li><b>4</b><h3>Entrega</h3><p>Você recebe o material editado, pronto para guardar e publicar.</p></li></ol></div></section>
+<section class="menina"><div class="wrap"><img src="img/logo-menina.jpg" alt="Logo Menina Produções" loading="lazy"><h2>Menina Produções</h2><p class="cab">Mais vídeos, bastidores e novidades do meu trabalho estão no Instagram.</p><a class="btn" href="https://www.instagram.com/menina_producoes/" target="_blank" rel="noopener">@menina_producoes</a></div></section>
+<section id="contato"><div class="wrap contato"><div><h2>Vamos registrar o seu momento?</h2><p>Preencha os dados e a mensagem já abre pronta no WhatsApp, ou fale direto comigo.</p><a class="numero" href="https://wa.me/5573988057306?text=Ol%C3%A1%2C%20Manoela!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">(73) 98805-7306</a></div>
+<form><label>Seu nome<input name="nome" required autocomplete="name"></label><label>Tipo de registro<select name="tipo"><option>Festa</option><option>Ritual</option><option>Stories</option><option>Marketing digital</option><option>Outro</option></select></label>
+<label>Data (se já tiver)<input type="date" name="data"></label><label>Cidade<input name="cidade"></label><button class="btn cheio">Enviar pelo WhatsApp</button></form></div></section>
+</main>
+<footer><div class="wrap">Manoela Arruda · Menina Produções</div></footer>
+<a class="btn cheio zap" href="https://wa.me/5573988057306?text=Ol%C3%A1%2C%20Manoela!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">WhatsApp</a>
+<div class="tela" role="dialog" aria-modal="true" aria-label="Vídeo em tela cheia"><div class="topo"><h3></h3><button class="btn fechar">Fechar</button></div><video controls playsinline></video><div class="baixo"><button class="btn ant">Anterior</button><button class="btn prox">Próximo</button></div></div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const calmo=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const vis=new Set();let atual=null,origem=null,lista=[];
+const tocar=v=>{if(!calmo&&!atual)v.play().catch(()=>{})};
+const obs=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){vis.add(v);tocar(v)}else{vis.delete(v);v.pause()}}),{threshold:.15});
+$$('video.auto').forEach(v=>{v.muted=true;obs.observe(v)});
+const rolar=()=>{const h=document.documentElement;$('.barra').style.width=(scrollY/(h.scrollHeight-h.clientHeight)*100)+'%';$('nav').classList.toggle('solido',scrollY>40)};
+addEventListener('scroll',rolar,{passive:true});rolar();
+$('.menu').onclick=()=>$('.links').classList.toggle('aberto');
+$$('.links a').forEach(a=>a.onclick=()=>$('.links').classList.remove('aberto'));
+if(!calmo&&matchMedia('(hover: hover)').matches){
+ $('.hero').addEventListener('mousemove',e=>{const h=e.currentTarget,r=h.getBoundingClientRect();h.style.setProperty('--x',e.clientX-r.left+'px');h.style.setProperty('--y',e.clientY-r.top+'px')});
+ $$('.card,.tilt').forEach(c=>{c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateY(${x*6}deg) rotateX(${-y*6}deg)`});c.addEventListener('mouseleave',()=>c.style.transform='')});
+}
+$$('.filtros button').forEach(b=>b.onclick=()=>{$$('.filtros button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});$$('.grid .card').forEach(c=>c.hidden=b.dataset.f!=='todos'&&c.dataset.cat!==b.dataset.f)});
+const tela=$('.tela'),player=tela.querySelector('video');
+function mostrar(c){atual=c;const i=c.dataset.i;player.poster=`capas/capa-${i}.jpg`;player.src=`videos/video-${i}.mp4`;tela.querySelector('h3').textContent=c.dataset.t;player.muted=false;player.play().catch(()=>{})}
+$$('.card').forEach(c=>c.onclick=()=>{origem=c;lista=$$('.card').filter(x=>!x.hidden);tela.classList.add('aberta');document.body.style.overflow='hidden';$$('video.auto').forEach(v=>v.pause());mostrar(c);$('.fechar').focus();history.pushState({v:1},'')});
+const passo=n=>mostrar(lista[(lista.indexOf(atual)+n+lista.length)%lista.length]);
+$('.ant').onclick=()=>passo(-1);$('.prox').onclick=()=>passo(1);
+function encerrar(){if(!atual)return;atual=null;player.pause();player.removeAttribute('src');player.load();tela.classList.remove('aberta');document.body.style.overflow='';origem.focus({preventScroll:true});vis.forEach(tocar)}
+const voltar=()=>{if(atual)history.back()};
+$('.fechar').onclick=voltar;addEventListener('popstate',encerrar);
+addEventListener('keydown',e=>{if(!atual)return;if(e.key==='Escape')voltar();if(e.key==='ArrowRight')passo(1);if(e.key==='ArrowLeft')passo(-1)});
+$('form').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target),d=f.get('data').split('-').reverse().join('/');
+const t=`Olá, Manoela! Meu nome é ${f.get('nome')}. Quero um orçamento para: ${f.get('tipo')}.`+(d?` Data: ${d}.`:'')+(f.get('cidade')?` Cidade: ${f.get('cidade')}.`:'');
+window.open('https://wa.me/5573988057306?text='+encodeURIComponent(t),'_blank')};
+</script></body></html>
